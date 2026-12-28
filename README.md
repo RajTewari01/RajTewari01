@@ -230,17 +230,32 @@ Shipped across **3 independent platforms** with GitHub Actions CI/CD: a Python/P
 <div align="center">
 
 <picture>
-  <source media="(max-width: 640px)" srcset="https://github-readme-stats.vercel.app/api?username=RajTewari01&show_icons=true&include_all_commits=true&count_private=true&bg_color=ffffff&border_color=e3dfd7&title_color=1c1b18&icon_color=c43225&text_color=5c574f&ring_color=141413&rank_icon=percentile" width="100%"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=RajTewari01&show_icons=true&include_all_commits=true&count_private=true&bg_color=ffffff&border_color=e3dfd7&title_color=1c1b18&icon_color=c43225&text_color=5c574f&ring_color=141413&rank_icon=percentile"/>
+  <source media="(max-width: 640px)" srcset="./assets/github-stats.svg" width="100%"/>
+  <img width="49%" src="./assets/github-stats.svg" alt="GitHub Commits &amp; Overview — @RajTewari01"/>
 </picture>
 <picture>
   <source media="(max-width: 640px)" srcset="https://streak-stats.demolab.com?user=RajTewari01&background=ffffff&border=e3dfd7&ring=141413&fire=c43225&currStreakLabel=c43225&sideNums=1c1b18&currStreakNum=1c1b18&dates=7a7368&sideLabels=5c574f&stroke=e3dfd7" width="100%"/>
-  <img width="49%" src="https://streak-stats.demolab.com?user=RajTewari01&background=ffffff&border=e3dfd7&ring=141413&fire=c43225&currStreakLabel=c43225&sideNums=1c1b18&currStreakNum=1c1b18&dates=7a7368&sideLabels=5c574f&stroke=e3dfd7"/>
+  <img width="49%" src="https://streak-stats.demolab.com?user=RajTewari01&background=ffffff&border=e3dfd7&ring=141413&fire=c43225&currStreakLabel=c43225&sideNums=1c1b18&currStreakNum=1c1b18&dates=7a7368&sideLabels=5c574f&stroke=e3dfd7" alt="GitHub Contribution Streak — @RajTewari01"/>
 </picture>
 
 <br/>
 
-<img width="99%" src="https://github-readme-activity-graph.vercel.app/graph?username=RajTewari01&bg_color=ffffff&color=5c574f&line=141413&point=c43225&area=true&area_color=f4f2ec&title_color=1c1b18&border_color=e3dfd7&custom_title=Contribution%20Activity"/>
+<picture>
+  <source media="(max-width: 640px)" srcset="./assets/yearly-commits.svg" width="100%"/>
+  <img width="49%" src="./assets/yearly-commits.svg" alt="Yearly Contribution Momentum (2024–2026)"/>
+</picture>
+<picture>
+  <source media="(max-width: 640px)" srcset="./assets/top-languages.svg" width="100%"/>
+  <img width="49%" src="./assets/top-languages.svg" alt="Language Footprint Across 44 Repositories"/>
+</picture>
+
+<br/><br/>
+
+<img width="99%" src="https://ghchart.rshah.org/c43225/RajTewari01" alt="52-Week GitHub Contribution Heatmap — @RajTewari01"/>
+
+<br/><br/>
+
+<img width="99%" src="https://github-readme-activity-graph.vercel.app/graph?username=RajTewari01&bg_color=ffffff&color=5c574f&line=141413&point=c43225&area=true&area_color=f4f2ec&title_color=1c1b18&border_color=e3dfd7&custom_title=Contribution%20Activity" alt="30-Day Contribution Activity"/>
 
 </div>
 

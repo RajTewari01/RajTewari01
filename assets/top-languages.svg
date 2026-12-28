@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-label="Language Footprint Across 44 Repositories">
+  <style>
+    .serif { font-family: Georgia, "Hiragino Mincho ProN", "Yu Mincho", serif; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+    .mono { font-family: "JetBrains Mono", "SFMono-Regular", Menlo, Consolas, ui-monospace, monospace; }
+  </style>
+
+  <defs>
+    <clipPath id="langBarClip">
+      <rect x="20" y="56" width="455" height="10" rx="4"/>
+    </clipPath>
+  </defs>
+
+  <!-- Washi Light Card Frame -->
+  <rect x="0.5" y="0.5" width="494" height="194" rx="4.5" fill="#FFFFFF" stroke="#E3DFD7" stroke-width="1"/>
+
+  <!-- Header -->
+  <rect x="20" y="16" width="20" height="20" rx="4" fill="#B83B2A"/>
+  <rect x="22.5" y="18.5" width="15" height="15" rx="2.5" fill="none" stroke="#FFFFFF" stroke-width="0.75"/>
+  <text x="30" y="30" text-anchor="middle" class="serif" font-size="10.5" font-weight="700" fill="#FFFFFF">言</text>
+  <text x="48" y="29.5" class="mono" font-size="10" font-weight="600" fill="#7A756C" letter-spacing="1.4">03 / LANGUAGE FOOTPRINT · 44 REPOS</text>
+  <line x1="20" y1="43" x2="475" y2="43" stroke="#EFECE5" stroke-width="1"/>
+
+  <!-- Multi-Segment Proportional Language Bar (87 repo-language appearances) -->
+  <g clip-path="url(#langBarClip)">
+    <rect x="20" y="56" width="151.7" height="10" fill="#141413"/>
+    <rect x="171.7" y="56" width="109.8" height="10" fill="#C43225"/>
+    <rect x="281.5" y="56" width="88.9" height="10" fill="#5C574F"/>
+    <rect x="370.4" y="56" width="47.1" height="10" fill="#8C867C"/>
+    <rect x="417.5" y="56" width="31.4" height="10" fill="#B83B2A"/>
+    <rect x="448.9" y="56" width="26.1" height="10" fill="#D8D2C6"/>
+  </g>
+
+  <!-- 2-Column Legend (Left) -->
+  <circle cx="25" cy="91" r="4.2" fill="#141413"/>
+  <text x="36" y="95" class="sans" font-size="12" font-weight="600" fill="#1C1B18">Python</text>
+  <text x="232" y="95" text-anchor="end" class="mono" font-size="11" fill="#7A7368">29 repos</text>
+
+  <circle cx="25" cy="117" r="4.2" fill="#C43225"/>
+  <text x="36" y="121" class="sans" font-size="12" font-weight="600" fill="#1C1B18">HTML / CSS</text>
+  <text x="232" y="121" text-anchor="end" class="mono" font-size="11" fill="#7A7368">21 repos</text>
+
+  <circle cx="25" cy="143" r="4.2" fill="#5C574F"/>
+  <text x="36" y="147" class="sans" font-size="12" font-weight="600" fill="#1C1B18">JavaScript</text>
+  <text x="232" y="147" text-anchor="end" class="mono" font-size="11" fill="#7A7368">17 repos</text>
+
+  <!-- 2-Column Legend (Right) -->
+  <circle cx="264" cy="91" r="4.2" fill="#8C867C"/>
+  <text x="275" y="95" class="sans" font-size="12" font-weight="600" fill="#1C1B18">C++ / CUDA / Docker</text>
+  <text x="475" y="95" text-anchor="end" class="mono" font-size="11" fill="#7A7368">9 repos</text>
+
+  <circle cx="264" cy="117" r="4.2" fill="#B83B2A"/>
+  <text x="275" y="121" class="sans" font-size="12" font-weight="600" fill="#1C1B18">TypeScript</text>
+  <text x="475" y="121" text-anchor="end" class="mono" font-size="11" fill="#7A7368">6 repos</text>
+
+  <circle cx="264" cy="143" r="4.2" fill="#D8D2C6" stroke="#8C867C" stroke-width="0.6"/>
+  <text x="275" y="147" class="sans" font-size="12" font-weight="600" fill="#1C1B18">Dart / Kotlin</text>
+  <text x="475" y="147" text-anchor="end" class="mono" font-size="11" fill="#7A7368">5 repos</text>
+
+  <!-- Bottom Strip -->
+  <line x1="20" y1="159" x2="475" y2="159" stroke="#EFECE5" stroke-width="1"/>
+  <text x="20" y="177" class="sans" font-size="10.5" fill="#7A7368">Across 44 owned GitHub repositories (public &amp; private)</text>
+  <text x="475" y="177" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#1C1B18">ML · SYSTEMS · WEB · MOBILE</text>
+</svg>
